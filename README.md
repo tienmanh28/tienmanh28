@@ -4,6 +4,8 @@ Blockchain developer in Da Nang, Vietnam. I write smart contracts in Solidity an
 
 Open to Solidity and Web3 full-stack roles.
 
+**Contact:** [LinkedIn](https://www.linkedin.com/in/tienmanh28) · [tienmanh1728@gmail.com](mailto:tienmanh1728@gmail.com)
+
 ## Projects
 
 | Project | What it does | Try it |
@@ -16,9 +18,9 @@ All three run on the Sepolia testnet only and have not been independently audite
 
 ## Stack
 
-- **Smart contracts:** Solidity, Foundry, Hardhat, OpenZeppelin
+- **Smart contracts:** Solidity, Foundry, OpenZeppelin
 - **Testing:** unit, fuzz and invariant tests
-- **Web:** TypeScript, React, Node.js, viem, wagmi, Ethers.js
+- **Web:** TypeScript, React, Node.js, viem, wagmi
 - **Infrastructure:** GitHub Actions, Docker, IPFS, Cloudflare
 
 ## How I work
